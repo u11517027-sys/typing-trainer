@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>英打學習軟體 v0.1</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">v0.1 基礎打字練習</span>
+      <h1>英打學習軟體</h1>
+    </header>
+
+    <div class="stats">
+      <div>時間：<span id="time">0</span> 秒</div>
+      <div>速度 (WPM)：<span id="wpm">0</span></div>
+      <div>準確率：<span id="accuracy">100</span>%</div>
+    </div>
+
+    <div id="quote-display" class="quote-display"></div>
+
+    <textarea
+      id="quote-input"
+      class="quote-input"
+      placeholder="點擊這裡開始輸入上方英文句子..."
+      autofocus
+    ></textarea>
+
+    <button id="restart-btn">換一句 / 重新開始</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

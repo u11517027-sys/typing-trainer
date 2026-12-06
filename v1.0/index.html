@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>英打學習軟體 v1.0 正式版</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="top-nav">
+      <a href="../index.html" class="back-link">← 返回版本歷程 / 作品集首頁</a>
+      <span class="badge">v1.0 正式完整版</span>
+    </div>
+
+    <header>
+      <h1>英打學習軟體</h1>
+      <p class="subtitle">支援即時鍵盤提示、按鍵音效、多題庫挑戰與本機成績紀錄</p>
+    </header>
+
+    <div class="controls">
+      <label>
+        題庫類別：
+        <select id="category-select">
+          <option value="sentences">日常句子</option>
+          <option value="words">基礎單字</option>
+          <option value="coding">程式詞彙</option>
+        </select>
+      </label>
+
+      <label>
+        計時模式：
+        <select id="mode-select">
+          <option value="free">自由練習（正計時）</option>
+          <option value="30">30 秒挑戰</option>
+          <option value="60">60 秒挑戰</option>
+        </select>
+      </label>
+
+      <label class="checkbox-label">
+        <input type="checkbox" id="sound-toggle" checked />
+        按鍵音效
+      </label>
+
+      <label class="checkbox-label">
+        <input type="checkbox" id="keyboard-toggle" checked />
+        顯示鍵盤提示
+      </label>
+    </div>
+
+    <div class="stats">
+      <div class="stat-box">
+        <span class="stat-label">時間</span>
+        <span class="stat-value"><span id="time">0</span> 秒</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">速度 (WPM)</span>
+        <span class="stat-value" id="wpm">0</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">準確率</span>
+        <span class="stat-value"><span id="accuracy">100</span>%</span>
+      </div>
+    </div>
+
+    <div class="progress-bar-bg">
+      <div id="progress-bar" class="progress-bar-fill"></div>
+    </div>
+
+    <div id="quote-display" class="quote-display"></div>
+
+    <textarea
+      id="quote-input"
+      class="quote-input"
+      placeholder="點擊這裡開始輸入上方英文內容..."
+      autofocus
+    ></textarea>
+
+    <div id="virtual-keyboard" class="virtual-keyboard"></div>
+
+    <div id="result-card" class="result-card hidden">
+      <h3>本輪練習結算</h3>
+      <p id="result-text"></p>
+      <p id="mistake-summary" class="mistake-summary"></p>
+    </div>
+
+    <div class="actions">
+      <button id="restart-btn">換一題 / 重新開始</button>
+      <button id="clear-history-btn" class="secondary-btn">清除歷史紀錄</button>
+    </div>
+
+    <section class="history-section">
+      <h2>最近練習紀錄</h2>
+      <ul id="history-list" class="history-list"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

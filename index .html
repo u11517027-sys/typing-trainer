@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>個人作品集｜英打學習軟體開發歷程</title>
+  <style>
+    * { box-sizing: border-box; font-family: "Segoe UI", system-ui, sans-serif; }
+    body {
+      margin: 0;
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+    .hero {
+      background: linear-gradient(135deg, #1e3a8a, #2563eb);
+      color: white;
+      padding: 3.5rem 1.5rem;
+      text-align: center;
+    }
+    .hero h1 { margin: 0 0 10px 0; font-size: 2rem; }
+    .hero p { margin: 0 auto; max-width: 600px; opacity: 0.92; }
+    .main {
+      max-width: 860px;
+      margin: -2rem auto 3rem;
+      padding: 0 16px;
+    }
+    .card {
+      background: white;
+      border-radius: 14px;
+      padding: 1.6rem;
+      margin-bottom: 1.2rem;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+      border: 1px solid #e2e8f0;
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 0.8rem;
+    }
+    .tag {
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+    .tag-v1 { background: #dbeafe; color: #1d4ed8; }
+    .tag-v02 { background: #dcfce7; color: #15803d; }
+    .tag-v01 { background: #f1f5f9; color: #475569; }
+    .btn {
+      display: inline-block;
+      padding: 8px 18px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .btn:hover { background: #1d4ed8; }
+    .btn-outline {
+      background: white;
+      color: #2563eb;
+      border: 1.5px solid #2563eb;
+    }
+    .btn-outline:hover { background: #eff6ff; }
+    ul { margin: 0.5rem 0 0 1.2rem; color: #475569; }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <h1>英打學習軟體 — 專案作品與開發歷程</h1>
+    <p>從最小可行版本（v0.1）逐步迭代至完整互動版本（v1.0），記錄介面設計與前端邏輯演進。</p>
+  </section>
+
+  <main class="main">
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <span class="tag tag-v1">v1.0 正式完整版</span>
+          <h2 style="margin: 8px 0 0 0;">虛擬鍵盤導引、音效回饋與歷史紀錄</h2>
+        </div>
+        <a href="./v1.0/index.html" class="btn">開啟 v1.0 正式版 →</a>
+      </div>
+      <ul>
+        <li>新增視覺化虛擬鍵盤，即時亮燈提示下一個目標按鍵。</li>
+        <li>加入 Web Audio API 按鍵音效回饋與完成度進度條。</li>
+        <li>整合 localStorage 本機儲存，保留最近練習速度與準確率紀錄。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <span class="tag tag-v02">v0.2 功能迭代版</span>
+          <h2 style="margin: 8px 0 0 0;">多題庫切換、倒數挑戰與易錯字統計</h2>
+        </div>
+        <a href="./v0.2/index.html" class="btn btn-outline">體驗 v0.2 →</a>
+      </div>
+      <ul>
+        <li>擴充題庫分類（日常句子、基礎單字、程式詞彙）。</li>
+        <li>新增 30 秒與 60 秒限時挑戰模式。</li>
+        <li>記錄練習過程中最常按錯的字元，結束時提供弱點提示。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div>
+          <span class="tag tag-v01">v0.1 初始原型 (MVP)</span>
+          <h2 style="margin: 8px 0 0 0;">基礎即時比對與 WPM 計算</h2>
+        </div>
+        <a href="./v0.1/index.html" class="btn btn-outline">體驗 v0.1 →</a>
+      </div>
+      <ul>
+        <li>完成核心字元逐一比對（正確綠色、錯誤紅色底線標示）。</li>
+        <li>實作計時器、每分鐘字數（WPM）與即時準確率計算。</li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>
